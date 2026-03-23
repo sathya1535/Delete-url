@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEDISEV - Delete Account</title>
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to right, #eef2f7, #f8fafc);
+        margin: 0;
+    }
+
+    .container {
+        max-width: 480px;
+        margin: 70px auto;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 16px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        text-align: center;
+    }
+
+    h1 {
+        color: #1e293b;
+        font-size: 26px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #64748b;
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 14px;
+        margin: 10px 0;
+        border-radius: 12px;
+        border: 1px solid #e2e8f0;
+        background: #f8fafc;
+        font-size: 14px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+        border-color: #22c55e;
+        background: #ffffff;
+    }
+
+    textarea {
+        height: 100px;
+        resize: none;
+    }
+
+    button {
+        margin-top: 20px;
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 12px;
+        background: linear-gradient(to right, #16a34a, #22c55e);
+        color: white;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.03);
+        opacity: 0.95;
+    }
+
+    .note {
+        margin-top: 18px;
+        font-size: 12px;
+        color: #94a3b8;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Delete MEDISEV Account</h1>
+
+    <p>
+        You can request account deletion by submitting the form below.
+    </p>
+
+    <form action="mailto:medisevadmin@gmail.com" method="post" enctype="text/plain">
+
+        <input type="text" name="name" placeholder="Full Name" required>
+
+        <input type="email" name="email" placeholder="Registered Email" required>
+
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+
+        <textarea name="reason" placeholder="Reason (optional)"></textarea>
+
+        <button type="submit">Request Account Deletion</button>
+
+    </form>
+
+    <p class="note">
+      
+    </p>
+
+</div>
+
+</body>
+</html>
